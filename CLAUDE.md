@@ -79,6 +79,8 @@ Es gehen **keine** Anfragen mehr an fonts.googleapis.com, fonts.gstatic.com oder
 
 **Keine Koordinaten in der JSON-LD.** Die Adresse steht auf Todesfelde, `areaServed` nennt die Staedte. Ein `geo`-Block mit Koordinaten stand einmal drin und zeigte auf Luebeck, also auf einen anderen Ort als die Adresse. Entfernt. Wer ihn zurueckholt, braucht die echten Koordinaten von Todesfelde.
 
+**Favicon: nur Groessen ab 48 Pixel deklarieren.** Google zeigt den generischen Globus statt des Icons, sobald eine der `rel="icon"`-Angaben unter 48 Pixel liegt oder kein Vielfaches von 48 ist. Deshalb stehen im Head nur noch `favicon.ico` (enthaelt 48x48) und `favicon-192.png`. Die Dateien favicon-16.png und favicon-32.png liegen weiter in `images/`, werden aber nicht mehr im Markup genannt. Keine 16er oder 32er Deklaration wieder einbauen.
+
 **Umlaute.** Im Markup werden Umlaute teils als HTML-Entity (`&uuml;`) geschrieben, teils direkt. Beides existiert, im umgebenden Abschnitt konsistent bleiben.
 
 ## Commits
